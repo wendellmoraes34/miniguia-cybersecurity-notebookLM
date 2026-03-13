@@ -1,6 +1,8 @@
 # miniguia-cybersecurity-notebookLM
 Um pouco sobre meus estudos iniciais em cibersegurança utilizando IA, especificamente o notebookLM.
-Curadoria de Fontes.
+
+Fontes:
+
 Para a elaboração deste estudo, foram selecionadas 5 fontes abertas especializadas, que foram processadas para extração de conhecimento:
 
 Vídeo: 7 ataques hacker que entraram para a história [Top Tech] (Canaltech) - Aborda os impactos reais de ataques como WannaCry, Stuxnet e o apagão da Dyn.
