@@ -1,48 +1,51 @@
 # miniguia-cybersecurity-notebookLM
-Um pouco sobre meus estudos iniciais em cibersegurança utilizando IA, especificamente o notebookLM
-Curadoria de Fontes
+Um pouco sobre meus estudos iniciais em cibersegurança utilizando IA, especificamente o notebookLM.
+Curadoria de Fontes.
 Para a elaboração deste estudo, foram selecionadas 5 fontes abertas especializadas, que foram processadas para extração de conhecimento:
-Vídeo: 7 ataques hacker que entraram para a história [Top Tech] (Canaltech) - Aborda os impactos reais de ataques como WannaCry, Stuxnet e o apagão da Dyn
-.
-Vídeo: Todos os Ataques Hackers Explicados em 8 minutos (DuarttHub) - Explicação didática de vetores de ataque como Phishing, Injeção SQL, DDoS e Zero-Day
-.
-Vídeo (Documentário): CONHEÇA A PROFISSÃO CIBERSEGURANÇA (Hackone | CCIE Lucas Palma) - Focado na rotina de centros de operações de segurança (SOC), Red Team, Blue Team e o caminho de carreira
-.
-Guia Institucional (PDF): Guia de Prevenção a Incidentes de Segurança Cibernéticos 2025 (PGE/MS) - Focado em boas práticas, malwares, engenharia social e adequação à LGPD
-.
-Artigo Técnico: O que é um ataque de ransomware WannaCry? (Fortinet) - Estudo de caso profundo sobre a mecânica do ransomware, a exploração EternalBlue e formas de mitigação
-.
+
+Vídeo: 7 ataques hacker que entraram para a história [Top Tech] (Canaltech) - Aborda os impactos reais de ataques como WannaCry, Stuxnet e o apagão da Dyn.
+
+Vídeo: Todos os Ataques Hackers Explicados em 8 minutos (DuarttHub) - Explicação didática de vetores de ataque como Phishing, Injeção SQL, DDoS e Zero-Day.
+
+Vídeo (Documentário): CONHEÇA A PROFISSÃO CIBERSEGURANÇA (Hackone | CCIE Lucas Palma) - Focado na rotina de centros de operações de segurança (SOC), Red Team, Blue Team e o caminho de carreira.
+
+
+Guia Institucional (PDF): Guia de Prevenção a Incidentes de Segurança Cibernéticos 2025 (PGE/MS) - Focado em boas práticas, malwares, engenharia social e adequação à LGPD.
+
+Artigo Técnico: O que é um ataque de ransomware WannaCry? (Fortinet) - Estudo de caso profundo sobre a mecânica do ransomware, a exploração EternalBlue e formas de mitigação.
+
 
 --------------------------------------------------------------------------------
-Engenharia de Prompts e "Cicatrizes"
+    Engenharia de Prompts
 Para extrair as melhores respostas da IA, utilizei uma abordagem de "funil lógico", indo do conceito mais amplo até aplicações muito específicas.
 
 Prompt 1 (Visão Geral): "O que é Cibersegurança. Definição de Cybersecurity. Por que ela é importante hoje. Crescimento dos ataques digitais. Impacto em empresas, governos e pessoas"
     Resultado: A IA trouxe a base. Entregou estatísticas de que 78% das empresas brasileiras já sofreram ataques
     e detalhou os impactos financeiros massivos (ex: US$ 4,88 milhões em média por vazamentos via phishing).
+    
 Prompt 2 (Categorização): "Quais os principais tipos de ataques cibernéticos?"
     Resultado: Agrupamento muito útil das ameaças listadas nas fontes: 
     Malwares (Trojans, Worms)
     Engenharia Social (Baiting, Quid pro quo)
     Negação de Serviço (DDoS)
-    Interceptações (Injeção SQL, XSS)
-.
+    Interceptações (Injeção SQL, XSS).
+    
 Prompt 3 (Estudo de Casos): "Quais os ataques hackers mais famosos da história?"
     Resultado: Retorno focado no material do Canaltech, listando Stuxnet (arma cibernética)
     WannaCry (sequestro massivo)
-    Invasões corporativas como Sony e Yahoo
-.
+    Invasões corporativas como Sony e Yahoo.
+
 Prompt 4 e 5 (Defesa Prática): "Como se proteger de ataques cibernéticos?" / "Como uma empresa se protege desses ataques?"
     Resultado: A IA separou a resposta entre usuário final e ambiente corporativo, citando MFA
     Atualizações
-    SOC
+    SOC.
   
 Prompt 6 (Carreira): "Me forneça informações sobre como me tornar um profissional da área"
-Resultado: A resposta foi bem fundamentada pelo documentário da Hackone, destacando a necessidade de base em Redes, escolha de vertentes (Blue/Red Team) e certificações base como a Sec+
-.
-Cicatrizes / Dificuldades: Percebi que, se eu apenas perguntasse "Fale sobre ataques", a resposta poderia omitir a engenharia social que não envolve falhas de software. Foi necessário detalhar na conversa as subdivisões. Além disso, a IA tendia a agrupar malwares, então os prompts direcionados forçaram a distinção entre um Worm (autopropagável)
- e um Trojan (que exige execução disfarçada)
-.
+Resultado: A resposta foi bem fundamentada pelo documentário da Hackone, destacando a necessidade de base em Redes, escolha de vertentes (Blue/Red Team) e certificações base como a Sec+.
+
+Dificuldades: Percebi que, se eu apenas perguntasse "Fale sobre ataques", a resposta poderia omitir a engenharia social que não envolve falhas de software. Foi necessário detalhar na conversa as subdivisões. Além disso, a IA tendia a agrupar malwares, então os prompts direcionados forçaram a distinção entre um Worm (autopropagável)
+ e um Trojan (que exige execução disfarçada).
+ 
 
 --------------------------------------------------------------------------------
 Miniguia de Estudo
